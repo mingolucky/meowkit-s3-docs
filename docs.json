@@ -65,8 +65,8 @@
   "navbar": {
     "links": [
       {
-        "href": "https://meowkit.cc/",
-        "label": "Website"
+        "href": "https://meowkit.cc",
+        "label": "Home"
       },
       {
         "href": "https://meowkit.cc/collections/meowkit-s3",
@@ -74,11 +74,7 @@
       },
       {
         "href": "https://meowkit.cc/pages/download",
-        "label": "Downloads"
-      },
-      {
-        "href": "https://meowkit.cc/blogs/news",
-        "label": "Blog"
+        "label": "Download"
       }
     ]
   },
@@ -97,61 +93,9 @@
   "footer": {
     "socials": {
       "x": "https://x.com/meowkit_cc",
-      "github": "https://github.com/mingolucky/meowkit-s3-firmware",
-      "discord": "https://discord.com/invite/jSKvJXFmMM",
-      "facebook": "https://www.facebook.com/meowkit.cc",
-      "instagram": "https://www.instagram.com/meowkit_cc",
-      "youtube": "https://www.youtube.com/@meowkit_cc"
-    },
-    "links": [
-      {
-        "header": "Official resources",
-        "items": [
-          {
-            "label": "Website",
-            "href": "https://meowkit.cc/"
-          },
-          {
-            "label": "Downloads",
-            "href": "https://meowkit.cc/pages/download"
-          },
-          {
-            "label": "Blog",
-            "href": "https://meowkit.cc/blogs/news"
-          },
-          {
-            "label": "Kickstarter",
-            "href": "https://www.kickstarter.com/projects/whitecliff/meowkit-versatile-device-for-makers"
-          }
-        ]
-      },
-      {
-        "header": "Contact",
-        "items": [
-          {
-            "label": "Business: info@whiteclifftech.com",
-            "href": "mailto:info@whiteclifftech.com"
-          },
-          {
-            "label": "Support: support@whiteclifftech.com",
-            "href": "mailto:support@whiteclifftech.com"
-          },
-          {
-            "label": "WHITE CLIFF TECHNOLOGY LIMITED",
-            "href": "https://meowkit.cc/policies/legal-notice"
-          }
-        ]
-      },
-      {
-        "header": "Community",
-        "items": [
-          {
-            "label": "TikTok",
-            "href": "https://www.tiktok.com/@meowkit_cc"
-          }
-        ]
-      }
-    ]
+      "github": "https://github.com/mingolucky",
+      "discord": "https://discord.com/invite/jSKvJXFmMM"
+    }
   },
   "styling": {
     "eyebrows": "breadcrumbs"
@@ -162,17 +106,11 @@
   },
   "logo": {
     "light": "/images/横向3∶1dark.png",
-    "dark": "/images/横向3∶1dark.png",
-    "href": "https://meowkit.cc/"
+    "dark": "/images/横向3∶1dark.png"
   },
   "favicon": {
     "light": "/images/512x512pxapp网站图标dark.png",
     "dark": "/images/512x512pxapp网站图标dark.png"
   },
-  "description": "Official MeowKit documentation for the pocket-sized multi-tool for makers. Find setup guides, firmware updates, hardware specifications, and app tutorials.",
-  "seo": {
-    "metatags": {
-      "og:site_name": "MeowKit Documentation"
-    }
-  }
+  "description": "Official MeowKit-S3 documentation for setup, hardware specifications, firmware updates, interface controls, settings, schematics, and applications."
 }
