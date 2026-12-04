@@ -34,4 +34,45 @@ To insert the microSD card into your MeowKit-S3, do the following:
 
 ![SD Card Insertion](/images/SD-Card-Insertion.png "SD Card Insertion")
 
+### If your MeowKit-S3 doesn’t recognize the card
+
+If the microSD card still shows as unavailable on **Home** after insertion, try the following.
+
+- **Reinsert the card.** Turn off your MeowKit-S3, remove the card, and check the slot for dust or debris. Reinsert the card until it clicks into place, then turn the device back on.
+- **Check the card format.** MeowKit-S3 requires an **MBR** partition table and a **FAT32** file system. Connect your device to a computer with a USB data cable and open **Settings → USB MSC**. If the card appears as a removable drive, back up any files you can access before formatting the microSD card.
+- **Try another card.** If the drive doesn’t appear on your computer, try another USB data cable or port. If MeowKit-S3 still can’t read the card, try a known-good **4–32 GB** microSD card set up with MBR and FAT32.
+
+If the card is recognized and your app files are missing, open **SD Card Files** and check that folders such as `badusb` and `infrared` are directly in the card’s root directory. Copy the **contents** of the `sd files` folder to the root and keep the folder structure intact. [Firmware SD card files](https://github.com/mingolucky/meowkit-s3-firmware/tree/main/sd%20files)
+
+Not all microSD cards function immediately after insertion
+
+---
+
+## Formatting the microSD card
+
+Format the microSD card on your computer through **USB Mass Storage (MSC)** mode. Keep the card in your MeowKit-S3 and connect the device with a USB data cable.
+
+<Steps>
+  <Step title="Connect MeowKit-S3 to your computer and open **Settings → USB MSC**. Wait for the card to appear as a removable drive.">
+  </Step>
+  <Step title="Open your computer’s disk utility and select that drive. Use an **MBR (Master Boot Record)** partition table and format the volume as **FAT32**.">
+  </Step>
+  <Step title="Copy the **contents** of the `sd files` folder to the **root of the card**, keeping the folder structure intact. [Firmware SD card files](https://github.com/mingolucky/meowkit-s3-firmware/tree/main/sd%20files)">
+  </Step>
+  <Step title="Safely eject the drive on your computer, then exit **USB MSC** on MeowKit-S3. Open **SD Card Files** to check that your folders appear.">
+  </Step>
+</Steps>
+
+<Warning>
+  Formatting erases the files on the microSD card. Back up anything you want to keep and confirm that you have selected the drive shared by MeowKit-S3.
+</Warning>
+
+---
+
+## Safely removing the microSD card
+
+Once your files are saved, turn off MeowKit-S3 or select **Safe Remove** under **Settings → Advanced → System → SD Card**, if available. Wait for the device to turn off or show **Safe to remove**, then gently press the card to release it and pull it out.
+
+If you’re using **USB MSC**, safely eject the drive on your computer first, then exit **USB MSC** on MeowKit-S3.
+
 ---
