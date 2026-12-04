@@ -1,7 +1,10 @@
 ---
 title: "microSD card setup"
-description: "Set up a microSD card for MeowKit-S3, choose the right format, and use USB Mass Storage mode to copy and edit application files on your computer."
-keywords: ["MeowKit-S3", "microSD", "FAT32", "USB MSC"]
+keywords:
+  - "MeowKit-S3"
+  - "microSD"
+  - "FAT32"
+  - "USB MSC"
 ---
 
 This guide shows you how to insert and safely remove a microSD card, format it on your computer, and copy and edit app files using USB Mass Storage (MSC) mode.
@@ -14,14 +17,4 @@ After updating the firmware, copy the **contents** of the `sd files` folder to t
   We recommend a **4–32 GB microSD card** marked **A1** and **Class 10 (C10)**.
 </Warning>
 
-## microSD 卡设置
-
-本指南介绍如何插入和安全取出 microSD 卡、在电脑上格式化存储卡，以及通过 USB 大容量存储（MSC）模式在电脑上复制和编辑应用文件。
-
-更新固件后，将 `sd files` 文件夹**里面的内容**复制到 microSD 卡的**根目录**。保留原有目录结构，确保 `badusb`、`infrared` 等文件夹直接位于卡的根目录下。 [固件配套 SD 卡文件](https://github.com/mingolucky/meowkit-s3-firmware/tree/main/sd%20files)
-
-<Warning>
-  请使用 **MBR（MS-DOS）** 分区表和 **FAT32** 文件系统。即使分区已格式化为 FAT32，MeowKit-S3 也无法挂载使用 **GPT** 分区表的存储卡。
-
-  推荐使用标有 **A1** 和 **Class 10（C10）** 的 **4–32 GB microSD 卡**。
-</Warning>
+---
