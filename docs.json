@@ -25,6 +25,7 @@
         "pages": [
           "getting-started",
           "first-start",
+          "microsd-card-setup",
           "firmware-update",
           "main-interface",
           "settings",
