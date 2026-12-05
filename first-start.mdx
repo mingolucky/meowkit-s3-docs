@@ -63,9 +63,9 @@ Briefly short the `RESET` and `GND` pins on the GPIO header with a jumper wire o
 
 Make sure a microSD card is inserted into your MeowKit before using storage-related features or updating firmware. The microSD card is used to store apps, assets, configuration files, media, logs, and other user data.
 
-MeowKit supports FAT16 and FAT32 file systems and is compatible with most microSD / microSDHC cards. For the best compatibility and performance, we recommend using a standard 8–32 GB FAT32-formatted microSD card.
+MeowKit-S3 supports **FAT16** and **FAT32** file systems and is compatible with most microSD and microSDHC cards. For optimal compatibility and performance, we recommend a **4–32 GB microSD card** rated **A1** and **Class 10 (C10)**, formatted with an **MBR (MS-DOS)** partition table and a **FAT32** file system.
 
-Higher-capacity cards may require longer initialization times and can vary depending on card quality and formatting. If the card is not recognized properly, please reformat it to FAT32 before use.
+MeowKit-S3 cannot mount cards using a **GPT** partition table, even if they are formatted as FAT32. Higher-capacity cards may require longer initialization times. If your card is not recognized, reformat it using MBR and FAT32 before use.
 
 ![Correct microSD card insertion direction for MeowKit-S3](/images/SD-Card-Insertion.png "SD Card Insertion")
 

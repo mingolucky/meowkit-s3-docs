@@ -53,13 +53,18 @@ Not all microSD cards function immediately after insertion
 Format the microSD card on your computer through **USB Mass Storage (MSC)** mode. Keep the card in your MeowKit-S3 and connect the device with a USB data cable.
 
 <Steps>
-  <Step title="Connect MeowKit-S3 to your computer and open **Settings → USB MSC**. Wait for the card to appear as a removable drive.">
+  <Step title="**Connect the card to your computer.**">
+    Leave the card in MeowKit-S3 and connect the device with a USB-C data cable. Open **Settings → USB MSC** and wait for the removable drive to appear.
   </Step>
-  <Step title="Open your computer’s disk utility and select that drive. Use an **MBR (Master Boot Record)** partition table and format the volume as **FAT32**.">
+  <Step title="**Set up MBR and FAT32.**">
+    - **Windows** — Open **Disk Management** and identify the card by its drive letter and capacity. Right-click the disk label on the left and check the partition style under **Properties → Volumes**. If the disk already uses **MBR**, format its volume as **FAT32**. If it uses **GPT**, back up the card, delete its volumes, convert the disk to **MBR**, and create a new **FAT32** simple volume. [Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/storage/disk-management/change-a-gpt-disk-into-an-mbr-disk?view=azuremgmtstreamanalytics-1.8.3&utm_source=chatgpt.com)
+    - **macOS** — Open **Disk Utility** and choose **View → Show All Devices**. Select the card’s top-level disk and click **Erase**. For a recommended **4–32 GB** card, set **Format** to **MS-DOS (FAT)** and **Scheme** to **Master Boot Record**, then click **Erase**. 
   </Step>
-  <Step title="Copy the **contents** of the `sd files` folder to the **root of the card**, keeping the folder structure intact. [Firmware SD card files](https://github.com/mingolucky/meowkit-s3-firmware/tree/main/sd%20files)">
+  <Step title="**Copy the firmware files.**">
+    Open the `sd files` folder in the firmware repository and copy **everything inside it** to the root of the card. Keep the folder structure intact. When you open the card, folders such as `badusb` and `infrared` should appear at the top level. [Get the firmware SD card files](https://github.com/mingolucky/meowkit-s3-firmware/tree/main/sd%20files)
   </Step>
-  <Step title="Safely eject the drive on your computer, then exit **USB MSC** on MeowKit-S3. Open **SD Card Files** to check that your folders appear.">
+  <Step title="**Eject the card and check your files.**">
+    Wait for the copy to finish, safely eject the drive on your computer, then exit **USB MSC** on MeowKit-S3. Swipe up from **Home** to open **SD Card Files** and check that the folders appear.
   </Step>
 </Steps>
 
